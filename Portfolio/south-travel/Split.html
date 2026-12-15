@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Split – South Travel</title>
+    <meta name="description" content="Oplev Split: den gamle bydel, Diocletians Palads, museer, bådture og lokal overnatning.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <a class="skip-link" href="#main">Spring til indhold</a>
+
+    <nav aria-label="Hovedmenu">
+        <a class="brand" href="Forside.html">South Travel</a>
+        <button class="menu-toggle" id="mobile-menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+        <ul id="nav-menu">
+            <li><a href="../index (3).html">Portfolio</a></li>
+            <li><a href="Forside.html">Forside</a></li>
+            <li><a href="Sardinien.html">Sardinien</a></li>
+            <li><a href="Split.html" aria-current="page">Split</a></li>
+            <li><a href="Kontakt.html">Kontakt</a></li>
+        </ul>
+    </nav>
+
+    <script>
+const toggle = document.getElementById('mobile-menu');
+const menu = document.getElementById('nav-menu');
+
+toggle.addEventListener('click', () => {
+  const open = menu.classList.toggle('active');
+  toggle.classList.toggle('active', open);
+  toggle.setAttribute('aria-expanded', open);
+});
+
+// Esc lukker menuen og flytter fokus tilbage til knappen
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && menu.classList.contains('active')) {
+    toggle.click();
+    toggle.focus();
+  }
+});
+</script>
+
+<main id="main">
+    <header class="hero">
+            <h1>Oplev Split</h1>
+            <p>Den gamle bydel, Diocletians Palads, museer og bådture.</p>
+            
+        </header>
+
+    <section>
+        <div class="container reverse">
+            <div class="item text">
+                <h2>Bo blandt de lokale</h2>
+                <p>Drømmer du om at opleve destinationen lidt mere autentisk? Ved at leje din egen lejlighed i samme bygning som lokale får du et indblik i deres hverdag og livet i området.
+
+Det er ofte en billigere måde at bo på, og samtidig kan de lokale give gode tips til seværdigheder, restauranter og nærliggende supermarkeder. De er ofte imødekommende og deler gerne ud af deres anbefalinger.</p>
+            </div>
+            <div class="item picture">
+                <img src="Split.lejlighed.jpg" alt="Udsigten fra altanen i lejligheden" width="300" height="400">
+            </div>
+        </div>
+
+        <div class="container reverse">
+            <div class="item text">
+                <h2>Indgangen til Splits gamle bydel</h2>
+                <p>Gennem denne åbning kommer du ind i den historiske bydel, hvor du blandt andet kan besøge Diocletians Palads og Game of Thrones-museet. Gå på opdagelse i de hyggelige gader, besøg lokale restauranter, shop i butikkerne eller nyd en is undervejs.
+                    Du kan også fortsætte gennem den gamle bydel ned til strandpromenaden, hvor du finder flere restauranter og mulighed for at tage på bådtur.</p>
+            </div>
+            <div class="item picture">
+                <img loading="lazy" decoding="async" src="bygninger.jpg" alt="Indgangen til det gamle Split og Diocletians Palads." width="300" height="400">
+            </div>
+        </div>
+
+        <div class="container reverse">
+            <div class="item text">
+                <h2>Oplev Diocletians Palads</h2>
+                <p>I Splits gamle bydel finder du Diocletians Palads, hvor du kan gå på opdagelse i historiske bygninger og besøge blandt andet juvelmuseet, rustningsmuseet, tårnet og kirken. Det koster fra 8 til 20 euro afhængigt af, hvilke dele af paladset du ønsker at udforske. Vil du op i tårnet, kræver det en billet.</p>
+            </div>
+            <div class="item picture">
+                <img loading="lazy" decoding="async" src="flag.jpg" alt="Udsigten fra tårnet i Split" width="300" height="400">
+            </div>
+        </div>
+
+        <div class="container reverse">
+            <div class="item text">
+                <h2>Museuet under Diocletians Palads</h2>
+                <p>Under Diocletians Palads finder du endnu et museum, hvor du kan gå på opdagelse i paladsets historie. Entréen koster 15 euro pr. person.</p>
+            </div>
+            <div class="item picture">
+                <img loading="lazy" decoding="async" src="museum.jpg" alt="Oplev et andet museum" width="300" height="400">
+            </div>
+        </div>
+
+        <div class="container reverse">
+            <div class="item text">
+                <h2>Tag på bådtur</h2>
+                <p>Langs strandpromenaden finder du omkring 15 boder, der tilbyder forskellige bådture. Du kan vælge mellem ture til forskellige øer, oplevelser ved solopgang eller solnedgang og udflugter med mulighed for at snorkle og besøge smukke stenstrande.
+
+Priserne ligger mellem 75 og 145 euro afhængigt af turens indhold og varighed.</p>
+            </div>
+            <div class="item picture">
+                <img loading="lazy" decoding="async" src="snorkletur.jpg" alt="Snorkel på en bådtur udenfor Split" width="300" height="400">
+            </div>
+        </div>
+
+        <div class="container reverse">
+            <div class="item text">
+                <h2>Hyggelig bar i den gamle bydel</h2>
+                <p>Midt i Splits gamle bydel finder du en hyggelig bar, hvor du kan tage en pause fra sightseeing og nyde stemningen i de historiske omgivelser. Her serveres både drinks, kaffe og mad, så stedet er oplagt til alt fra en afslappet kaffepause til en drink om aftenen.</p>
+            </div>
+            <div class="item picture">
+                <img loading="lazy" decoding="async" src="bar.jpg" alt="Oplev en bar midt i det gamle Split" width="300" height="400">
+            </div>
+        </div>       
+
+    </section>
+</main>
+
+    <section class="cta">
+        <h2>Skal vi hjælpe dig med turen?</h2>
+        <p>Vi hjælper dig med at designe din rejse til Sardinien eller Split.</p>
+        <a class="btn" href="Kontakt.html">Kontakt os</a>
+    </section>
+
+    <footer>
+        <div class="footer-column">
+            <h2>Kontakt</h2>
+            <p><b>Mail:</b> <a href="mailto:miagildhoffk@gmail.com">miagildhoffk@gmail.com</a></p>
+            <p><b>Tlf.:</b> <a href="tel:+4521426738">21 42 67 38</a></p>
+        </div>
+    </footer>
+
+</body>
+
+</html>

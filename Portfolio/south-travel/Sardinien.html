@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sardinien – South Travel</title>
+    <meta name="description" content="Planlæg en køretur på Sardinien fra Alghero til Arbatax og Stintino, med bådture, strande og priser på lejebiler.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <a class="skip-link" href="#main">Spring til indhold</a>
+
+    <nav aria-label="Hovedmenu">
+        <a class="brand" href="Forside.html">South Travel</a>
+        <button class="menu-toggle" id="mobile-menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+        <ul id="nav-menu">
+            <li><a href="../index (3).html">Portfolio</a></li>
+            <li><a href="Forside.html">Forside</a></li>
+            <li><a href="Sardinien.html" aria-current="page">Sardinien</a></li>
+            <li><a href="Split.html">Split</a></li>
+            <li><a href="Kontakt.html">Kontakt</a></li>
+        </ul>
+    </nav>
+
+    <script>
+const toggle = document.getElementById('mobile-menu');
+const menu = document.getElementById('nav-menu');
+
+toggle.addEventListener('click', () => {
+  const open = menu.classList.toggle('active');
+  toggle.classList.toggle('active', open);
+  toggle.setAttribute('aria-expanded', open);
+});
+
+// Esc lukker menuen og flytter fokus tilbage til knappen
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && menu.classList.contains('active')) {
+    toggle.click();
+    toggle.focus();
+  }
+});
+</script>
+
+<main id="main">
+    <header class="hero">
+            <h1>Sardinien</h1>
+            <p>En køretur fra Alghero til Arbatax og Stintino, forbi nationalparker og de smukkeste strande.</p>
+            
+        </header>
+
+    <section>
+
+        <div class="container reverse">
+            <div class="item text">
+                <h2>Køretur fra Alghero</h2>
+                <p>Med en lejebil kan du udforske Sardinien i dit eget tempo. Vi anbefaler en rute fra Alghero Lufthavn på tværs af øen til østkysten og Arbatax. Husk at gøre stop undervejs – især uden for Alghero, hvor du finder smuk natur, turkisblåt vand og imponerende bjerglandskaber.</p>
+            </div>
+            <div class="item picture">
+                <img src="Alghero.jpg" alt="Udsigten på en køretur gennem nationalparker på vejen til Arbatax"
+                    width="300" height="400">
+            </div>
+        </div>
+
+        <div class="container reverse">
+            <div class="item text">
+                <h2>Oplev nationalparker</h2>
+                <p>På køreturen fra Alghero Lufthavn til Arbatax anbefaler vi, at I planlægger et par stop undervejs. Ruten fører jer gennem nogle af Sardiniens smukke naturområder med grønne landskaber, imponerende bjerge og flotte udsigter. Tag jer tid til at nyde naturen og opleve øen undervejs.</p>
+            </div>
+            <div class="item picture">
+                <img loading="lazy" decoding="async" src="nationalpark.jpg" alt="Udsigten på en køretur gennem nationalparker på vejen til Arbatax"
+                    width="300" height="350">
+            </div>
+        </div>
+
+        <div class="container reverse">
+            <div class="item text">
+                <h2>Arbatax</h2>
+                <p>Arbatax er et oplagt stop på køreturen fra Alghero Lufthavn. Byen er kendt for sine karakteristiske rødbrune klipper og er samtidig et godt udgangspunkt for at udforske østkysten. Vi anbefaler at besøge områdets sandstrande med krystalklart vand eller tage på en bådtur til Cala Sisine, Cala Luna og Cala Gonone. Her kan du opleve imponerende klipper, smukke stenstrande og spændende grotter. </p>
+            </div>
+            <div class="item picture">
+                <img loading="lazy" decoding="async" src="arbataxvand.jpg" alt="Udsigt fra skrænt ved Arbatax" width="300" height="400">
+            </div>
+        </div>
+
+        <div class="container reverse">
+            <div class="item text">
+                <h2>Bådtur</h2>
+                <p>Vi anbefaler en bådtur fra Arbatax, hvor du for ca. 45 euro pr. person kan besøge Cala Sisine, Cala Luna og Cala Gonone. Stederne ligger langs østkysten og kan være svære at komme til i bil. Under sejlturen kan du nyde udsigten til de imponerende klipper og nationalparker, inden båden lægger til ved de smukke stenstrande. Du kan desuden tilkøbe et besøg i en grotte for 10 euro ekstra.</p>
+            </div>
+            <div class="item picture">
+                <img loading="lazy" decoding="async" src="calaluna.jpg" alt="En grotte med udsigt udover havet" width="300" height="200">
+            </div>
+        </div>
+
+        <div class="container reverse">
+            <div class="item text">
+                <h2>Stintino</h2>
+                <p>Vi anbefaler at afslutte turen i Stintino, som er kendt for sine smukke strande. Flere strande kræver reservation mindst to dage i forvejen og koster 2-10 euro. Der kan være mange besøgende, men du kan også tage gratis kajakker ud og udforske kysten. Hold dog øje med sejlrenderne.</p>
+            </div>
+            <div class="item picture">
+                <img loading="lazy" decoding="async" src="stintino.jpg" alt="Udsigten på den smukkeste strand i Stintino" width="300" height="200">
+            </div>
+        </div>
+
+    </section>
+
+    <section>
+        <h2 class="special-h2" id="bil-overskrift">Biltyper og priser</h2>
+        <table id="bil-tabel" aria-labelledby="bil-overskrift">
+            <thead>
+                <tr>
+                    <th scope="col">Biltype</th>
+                    <th scope="col">Pris pr. dag</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Rækker vil blive genereret her -->
+            </tbody>
+        </table>
+
+        <script>
+            fetch("./Bilpriser.json") // Henter JSON-data fra filen
+                .then((response) => {
+                    if (!response.ok) {
+                        throw new Error(`HTTP-fejl! status: ${response.status}`);
+                    }
+                    return response.json(); // Konverterer til JavaScript-objekt
+                })
+                .then((data) => {
+                    genererTabel(data); // Kalder funktionen for at generere tabellen
+                })
+                .catch((error) => {
+                    console.error("Fejl ved hentning af JSON:", error);
+                    document.querySelector("#bil-tabel tbody").innerHTML = '<tr><td colspan="2">Priserne kunne ikke hentes. Prøv igen senere.</td></tr>';
+                });
+
+            // Funktion til at generere tabelrækker
+            function genererTabel(data) {
+                const tabelBody = document.querySelector("#bil-tabel tbody");
+
+                // Gå igennem JSON-data og tilføj rækker
+                data.forEach((item) => {
+                    const row = document.createElement("tr");
+
+                    // Opret celler og tilføj data
+                    const biltypeCell = document.createElement("td");
+                    biltypeCell.textContent = item.biltype;
+
+                    const prisCell = document.createElement("td");
+                    prisCell.textContent = item.pris;
+
+                    // Tilføj celler til rækken
+                    row.appendChild(biltypeCell);
+                    row.appendChild(prisCell);
+
+                    // Tilføj rækken til tabelens body
+                    tabelBody.appendChild(row);
+                });
+            }
+        </script>
+    </section>
+
+    </main>
+
+    <section class="cta">
+        <h2>Skal vi hjælpe dig med turen?</h2>
+        <p>Vi hjælper dig med at designe din rejse til Sardinien eller Split.</p>
+        <a class="btn" href="Kontakt.html">Kontakt os</a>
+    </section>
+
+    <footer>
+        <div class="footer-column">
+            <h2>Kontakt</h2>
+            <p><b>Mail:</b> <a href="mailto:miagildhoffk@gmail.com">miagildhoffk@gmail.com</a></p>
+            <p><b>Tlf.:</b> <a href="tel:+4521426738">21 42 67 38</a></p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
